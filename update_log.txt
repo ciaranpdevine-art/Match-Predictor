@@ -1,6 +1,6 @@
-Last run: 2026-12-04 20:45 UK time
+Last run: 2026-12-05 03:38 UK time
 Results (season 2627)
-  E0: 1 new results, latest 2026-12-03
+  E0: 0 new results, latest 2026-12-03
   E1: 0 new results, latest 2026-11-29
   E2: 0 new results, latest 2026-12-01
   E3: 0 new results, latest 2026-12-01
