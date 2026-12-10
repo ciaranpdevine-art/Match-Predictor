@@ -1,7 +1,7 @@
-Last run: 2026-12-09 20:47 UK time
+Last run: 2026-12-10 10:22 UK time
 Results (season 2627)
   E0: 0 new results, latest 2026-12-06
-  E1: 0 new results, latest 2026-12-06
+  E1: 12 new results, latest 2026-12-09
   E2: 0 new results, latest 2026-12-05
   E3: 0 new results, latest 2026-12-05
 Fixtures
@@ -12,7 +12,7 @@ Fixtures
 Odds
   odds for 13 upcoming matches
 Europe (Champions League tab)
-  SP1: 0 new, 1291 stored, latest 2026-12-07
+  SP1: 1 new, 1292 stored, latest 2026-12-07
   D1: 0 new, 1026 stored, latest 2026-12-06
   I1: 0 new, 1280 stored, latest 2026-12-07
   F1: 0 new, 1035 stored, latest 2026-12-06
