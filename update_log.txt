@@ -1,14 +1,14 @@
-Last run: 2026-12-12 22:02 UK time
+Last run: 2026-12-13 09:39 UK time
 Results (season 2627)
   E0: 0 new results, latest 2026-12-06
   E1: 0 new results, latest 2026-12-09
   E2: 0 new results, latest 2026-12-05
   E3: 0 new results, latest 2026-12-05
 Fixtures
-  E0: 240 fixtures still to play
-  E1: 311 fixtures still to play
-  E2: 347 fixtures still to play
-  E3: 339 fixtures still to play
+  E0: 236 fixtures still to play
+  E1: 301 fixtures still to play
+  E2: 336 fixtures still to play
+  E3: 327 fixtures still to play
 Odds
   odds for 46 upcoming matches
 Europe (Champions League tab)
@@ -33,4 +33,4 @@ Europe (Champions League tab)
 Champions League: 36 upcoming matches predicted (fitted on 486 past CL games)
 Track record
 saved predictions for 56 upcoming matches (563 in the record)
-Built index.html (731 KB)
+Built index.html (729 KB)
