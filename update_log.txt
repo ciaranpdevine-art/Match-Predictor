@@ -1,27 +1,27 @@
-Last run: 2026-12-14 03:45 UK time
+Last run: 2026-12-15 01:28 UK time
 Results (season 2627)
-  E0: 0 new results, latest 2026-12-06
-  E1: 0 new results, latest 2026-12-09
-  E2: 0 new results, latest 2026-12-05
-  E3: 0 new results, latest 2026-12-05
+  E0: 10 new results, latest 2026-12-14
+  E1: 12 new results, latest 2026-12-13
+  E2: 12 new results, latest 2026-12-12
+  E3: 12 new results, latest 2026-12-12
 Fixtures
-  E0: 236 fixtures still to play
-  E1: 301 fixtures still to play
+  E0: 231 fixtures still to play
+  E1: 300 fixtures still to play
   E2: 336 fixtures still to play
   E3: 327 fixtures still to play
 Odds
   odds for 46 upcoming matches
 Europe (Champions League tab)
-  SP1: 0 new, 1292 stored, latest 2026-12-07
-  D1: 0 new, 1026 stored, latest 2026-12-06
-  I1: 0 new, 1280 stored, latest 2026-12-07
-  F1: 0 new, 1035 stored, latest 2026-12-06
-  N1: 0 new, 1052 stored, latest 2026-12-06
-  P1: 0 new, 1034 stored, latest 2026-12-07
-  B1: 0 new, 1053 stored, latest 2026-11-29
-  SC0: 0 new, 785 stored, latest 2026-12-07
-  T1: 0 new, 1154 stored, latest 2026-12-07
-  G1: 0 new, 798 stored, latest 2026-12-07
+  SP1: 10 new, 1302 stored, latest 2026-12-14
+  D1: 9 new, 1035 stored, latest 2026-12-13
+  I1: 10 new, 1290 stored, latest 2026-12-14
+  F1: 9 new, 1044 stored, latest 2026-12-13
+  N1: 8 new, 1060 stored, latest 2026-12-13
+  P1: 9 new, 1043 stored, latest 2026-12-14
+  B1: 9 new, 1062 stored, latest 2026-12-13
+  SC0: 4 new, 789 stored, latest 2026-12-13
+  T1: 9 new, 1163 stored, latest 2026-12-14
+  G1: 7 new, 805 stored, latest 2026-12-14
   AUT: 669 stored, latest 2026-12-06
   SWZ: 782 stored, latest 2026-12-06
   DNK: 679 stored, latest 2026-12-07
@@ -32,5 +32,5 @@ Europe (Champions League tab)
   CL 2026: 144 matches (108 played)
 Champions League: 36 upcoming matches predicted (fitted on 486 past CL games)
 Track record
-saved predictions for 51 upcoming matches (564 in the record)
-Built index.html (730 KB)
+saved predictions for 51 upcoming matches (565 in the record)
+Built index.html (731 KB)
