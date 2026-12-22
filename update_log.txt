@@ -1,9 +1,9 @@
-Last run: 2026-12-21 15:02 UK time
+Last run: 2026-12-22 00:29 UK time
 Results (season 2627)
-  E0: 0 new results, latest 2026-12-14
-  E1: 0 new results, latest 2026-12-13
-  E2: 0 new results, latest 2026-12-15
-  E3: 0 new results, latest 2026-12-15
+  E0: 10 new results, latest 2026-12-21
+  E1: 12 new results, latest 2026-12-19
+  E2: 12 new results, latest 2026-12-19
+  E3: 12 new results, latest 2026-12-20
 Fixtures
   E0: 225 fixtures still to play
   E1: 288 fixtures still to play
@@ -12,25 +12,25 @@ Fixtures
 Odds
   odds for 46 upcoming matches
 Europe (Champions League tab)
-  SP1: 0 new, 1302 stored, latest 2026-12-14
-  D1: 0 new, 1035 stored, latest 2026-12-13
-  I1: 0 new, 1290 stored, latest 2026-12-14
+  SP1: 10 new, 1312 stored, latest 2026-12-21
+  D1: 9 new, 1044 stored, latest 2026-12-20
+  I1: 10 new, 1300 stored, latest 2026-12-20
   F1: 0 new, 1044 stored, latest 2026-12-13
-  N1: 0 new, 1060 stored, latest 2026-12-13
-  P1: 0 new, 1043 stored, latest 2026-12-14
-  B1: 0 new, 1062 stored, latest 2026-12-13
-  SC0: 0 new, 789 stored, latest 2026-12-13
-  T1: 0 new, 1163 stored, latest 2026-12-14
-  G1: 0 new, 806 stored, latest 2026-12-16
+  N1: 9 new, 1069 stored, latest 2026-12-20
+  P1: 7 new, 1050 stored, latest 2026-12-21
+  B1: 9 new, 1071 stored, latest 2026-12-20
+  SC0: 6 new, 795 stored, latest 2026-12-20
+  T1: 9 new, 1172 stored, latest 2026-12-21
+  G1: 7 new, 813 stored, latest 2026-12-20
   AUT: 675 stored, latest 2026-12-13
-  SWZ: 788 stored, latest 2026-12-13
+  SWZ: 793 stored, latest 2026-12-20
   DNK: 679 stored, latest 2026-12-07
   NOR: 875 stored, latest 2026-12-13
   POL: 1080 stored, latest 2026-12-17
-  ROU: 1108 stored, latest 2026-12-14
+  ROU: 1116 stored, latest 2026-12-21
   SWE: 864 stored, latest 2026-11-29
   CL 2026: 144 matches (108 played)
 Champions League: 36 upcoming matches predicted (fitted on 486 past CL games)
 Track record
-saved predictions for 48 upcoming matches (611 in the record)
-Built index.html (735 KB)
+saved predictions for 86 upcoming matches (650 in the record)
+Built index.html (741 KB)
