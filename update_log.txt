@@ -1,8 +1,8 @@
-Last run: 2026-12-23 22:52 UK time
+Last run: 2026-12-24 13:45 UK time
 Results (season 2627)
   E0: 0 new results, latest 2026-12-21
   E1: 0 new results, latest 2026-12-19
-  E2: 0 new results, latest 2026-12-19
+  E2: 1 new results, latest 2026-12-22
   E3: 0 new results, latest 2026-12-20
 Fixtures
   E0: 220 fixtures still to play
@@ -17,11 +17,11 @@ Europe (Champions League tab)
   I1: 0 new, 1300 stored, latest 2026-12-20
   F1: 0 new, 1044 stored, latest 2026-12-13
   N1: 0 new, 1069 stored, latest 2026-12-20
-  P1: 0 new, 1050 stored, latest 2026-12-21
+  P1: 2 new, 1052 stored, latest 2026-12-22
   B1: 0 new, 1071 stored, latest 2026-12-20
   SC0: 0 new, 795 stored, latest 2026-12-20
   T1: 0 new, 1172 stored, latest 2026-12-21
-  G1: 0 new, 813 stored, latest 2026-12-20
+  G1: 1 new, 814 stored, latest 2026-12-23
   AUT: 675 stored, latest 2026-12-13
   SWZ: 793 stored, latest 2026-12-20
   DNK: 679 stored, latest 2026-12-07
@@ -32,5 +32,5 @@ Europe (Champions League tab)
   CL 2026: 144 matches (108 played)
 Champions League: 36 upcoming matches predicted (fitted on 486 past CL games)
 Track record
-saved predictions for 92 upcoming matches (657 in the record)
-Built index.html (738 KB)
+saved predictions for 93 upcoming matches (658 in the record)
+Built index.html (739 KB)
