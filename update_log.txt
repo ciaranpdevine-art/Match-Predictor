@@ -1,4 +1,4 @@
-Last run: 2026-12-26 12:55 UK time
+Last run: 2026-12-26 21:44 UK time
 Results (season 2627)
   E0: 0 new results, latest 2026-12-21
   E1: 0 new results, latest 2026-12-19
@@ -32,5 +32,5 @@ Europe (Champions League tab)
   CL 2026: 144 matches (108 played)
 Champions League: 36 upcoming matches predicted (fitted on 486 past CL games)
 Track record
-saved predictions for 133 upcoming matches (701 in the record)
+saved predictions for 95 upcoming matches (703 in the record)
 Built index.html (747 KB)
