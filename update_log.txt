@@ -1,9 +1,9 @@
-Last run: 2026-12-29 01:49 UK time
+Last run: 2026-12-29 14:56 UK time
 Results (season 2627)
-  E0: 10 new results, latest 2026-12-27
-  E1: 12 new results, latest 2026-12-26
-  E2: 12 new results, latest 2026-12-26
-  E3: 12 new results, latest 2026-12-26
+  E0: 0 new results, latest 2026-12-27
+  E1: 0 new results, latest 2026-12-26
+  E2: 0 new results, latest 2026-12-26
+  E3: 0 new results, latest 2026-12-26
 Fixtures
   E0: 210 fixtures still to play
   E1: 276 fixtures still to play
@@ -17,9 +17,9 @@ Europe (Champions League tab)
   I1: 0 new, 1300 stored, latest 2026-12-20
   F1: 0 new, 1044 stored, latest 2026-12-13
   N1: 0 new, 1069 stored, latest 2026-12-20
-  P1: 4 new, 1056 stored, latest 2026-12-28
-  B1: 9 new, 1080 stored, latest 2026-12-27
-  SC0: 6 new, 801 stored, latest 2026-12-27
+  P1: 0 new, 1056 stored, latest 2026-12-28
+  B1: 0 new, 1080 stored, latest 2026-12-27
+  SC0: 0 new, 801 stored, latest 2026-12-27
   T1: 0 new, 1172 stored, latest 2026-12-21
   G1: 0 new, 814 stored, latest 2026-12-23
   AUT: 675 stored, latest 2026-12-13
